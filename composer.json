@@ -33,6 +33,9 @@
     "source": "https://github.com/APIHorseRacing/horse-racing-api-php",
     "docs": "https://apihorseracing.com/documentation"
   },
+  "scripts": {
+    "test": "php tests/run.php"
+  },
   "config": {
     "sort-packages": true
   },
